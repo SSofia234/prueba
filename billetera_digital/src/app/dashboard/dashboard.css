@@ -1,0 +1,52 @@
+/* Fondo general */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #ffeef6; /* rosado muy suave */
+}
+
+/* Sidebar */
+.sidebar {
+  background: linear-gradient(180deg, #ff80ab, #f48fb1); /* degradado rosado */
+  color: #fff;
+  border-radius: 0 20px 20px 0;
+  box-shadow: 4px 0 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Título */
+.sidebar h4 {
+  font-weight: bold;
+  letter-spacing: 1px;
+  color: #fff;
+}
+
+/* Botones del menú */
+.menu-link {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 12px;
+  background: #f8bbd0; /* rosa claro */
+  color: #880e4f; /* vino oscuro */
+  font-weight: 500;
+  text-align: left;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.menu-link:hover {
+  background: #f48fb1; /* rosa más fuerte */
+  color: white;
+  transform: translateX(5px);
+  box-shadow: 0 4px 10px rgba(244, 143, 177, 0.4);
+}
+
+/* Contenido principal */
+.main-content {
+  background-color: #fff0f6; /* muy suave */
+  border-radius: 20px;
+  box-shadow: inset 0 0 20px rgba(255, 128, 171, 0.1);
+  min-height: 100vh;
+}

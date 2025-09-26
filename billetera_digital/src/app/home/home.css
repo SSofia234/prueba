@@ -1,0 +1,95 @@
+/* Fondo tipo banco */
+body {
+  background-image: url('https://mail.google.com/mail/u/0?ui=2&ik=c8bd9976bc&attid=0.1&permmsgid=msg-a:r7668709778251973588&th=1993e358f14521a8&view=fimg&fur=ip&permmsgid=msg-a:r7668709778251973588&sz=s0-l75-ft&attbid=ANGjdJ_0CQKBSZrhQeUV1wM1kknAHkUozNyfT2ny8YrmbnhYNeICGgSwP95yzVuh1ZJAuxgvXDri2LqNdZYv8j9ukBnyo9s1JaGQdBEh-8ogF8BNZ3dw4HNIoSAMPcI&disp=emb&realattid=ii_1993e3574454b67414d1&zw');
+  background-size: cover;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.container {
+  max-width: 600px;
+  width: 100%;
+  background: #ff04ab2c;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 10px 30px rgba(255, 255, 255, 0.4);
+  text-align: center;
+  margin-right: 50px; 
+  border: 5px solid #d63384;
+}
+
+/* Título principal */
+h1 {
+  color: #feffff;
+  font-weight: bold;
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+}
+
+/* Botones grandes */
+button.btn {
+  min-width: 150px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border-radius: 10px;
+  padding: 15px 25px;
+  transition: all 0.3s ease;
+}
+
+button.btn:hover {
+  background-color: #d63384;
+  color: #fff;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(253, 6, 179, 0.3);
+}
+
+.card {
+  border: none;
+  border-radius: 16px;
+  background: #ff04ab2c;
+  padding: 30px;
+  margin-top: 20px;
+  font-size: 1.2rem;
+}
+
+label {
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #0d1b2a;
+}
+
+input.form-control {
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  padding: 15px;
+  font-size: 1.2rem;
+  margin-top: 10px;
+}
+
+input.form-control:focus {
+  border-color: #198754;
+  box-shadow: 0 0 8px rgba(25, 135, 84, 0.5);
+}
+
+#balance-value {
+  font-size: 3rem;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+.text-success {
+  color: #157046 !important;
+  font-size: 20px;
+}
+
+.text-danger {
+  color: #ff0019 !important;
+  font-size: 20px;
+
+}

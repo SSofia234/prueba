@@ -1,0 +1,39 @@
+<!-- Navbar -->
+<nav class="navbar">
+  <div class="logo">🍼 DulceCuna</div>
+  <div class="nav-links">
+    <button (click)="irSaldo()" class="menu-link"> 🏡Muro</button>
+  </div>
+</nav>
+
+
+
+<div class="perfil-container">
+  <div class="perfil-header">
+    <img [src]="usuario.avatar" alt="Avatar" class="avatar">
+    <h2>{{ usuario.nombre }}</h2>
+  </div>
+
+  <h3>Mis Publicaciones</h3>
+  <div *ngIf="publicacionesUsuario.length > 0; else sinPublicaciones">
+    <div *ngFor="let pub of publicacionesUsuario" class="publicacion">
+      <img [src]="pub.imagen" alt="Imagen" class="imagen-publicacion">
+      <p><strong>{{ pub.descripcion }}</strong></p>
+      <small>{{ pub.fechaPublicacion | date: 'short' }}</small>
+      <div class="reacciones">
+        <span *ngIf="pub.reaccion">
+          <img [src]="pub.reaccion.icono" width="25" title="{{ pub.reaccion.label }}">
+          {{ pub.reaccion.label }}
+        </span>
+        <span>👍 {{ pub.likes }}</span>
+      </div>
+      <div class="comentarios">
+        <p *ngFor="let c of pub.comentarios">💬 {{ c }}</p>
+      </div>
+    </div>
+  </div>
+
+  <ng-template #sinPublicaciones>
+    <p>No has publicado nada todavía.</p>
+  </ng-template>
+</div>

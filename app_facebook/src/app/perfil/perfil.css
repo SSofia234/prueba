@@ -1,0 +1,181 @@
+/* Contenedor general del perfil */
+.perfil-container {
+  max-width: 600px;
+  margin: 30px auto;
+  background: #fffdf6;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+}
+
+/* Encabezado del perfil */
+.perfil-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+  border-bottom: 2px dashed #fdd835;
+  padding-bottom: 15px;
+}
+
+.perfil-header h2 {
+  margin: 0;
+  color: #d17b00;
+}
+
+/* Avatar */
+.avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: 3px solid #ffcc80;
+  background-color: #fff3e0;
+  
+}
+
+/* Título de publicaciones */
+h3 {
+  color: #ff8a65;
+  margin-top: 20px;
+  font-size: 22px;
+  text-align: center;
+}
+
+/* Publicación individual */
+.publicacion {
+  background: #fff8e1;
+  border: 2px solid #ffe0b2;
+  border-radius: 12px;
+  padding: 15px;
+  margin-top: 15px;
+}
+
+.imagen-publicacion {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ffecb3;
+}
+
+/* Reacciones */
+.reacciones {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.reacciones img {
+  vertical-align: middle;
+  margin-right: 5px;
+}
+
+/* Comentarios */
+.comentarios {
+  margin-top: 10px;
+  background: #f3e5f5;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.comentarios p {
+  margin: 5px 0;
+  font-size: 14px;
+  color: #6a1b9a;
+}
+
+/* Estilo para mensaje de no publicaciones */
+p {
+  text-align: center;
+  font-style: italic;
+  color: #9e9e9e;
+  margin-top: 20px;
+}
+.menu-link {
+  background-color: #ffd180;       /* Melocotón pastel */
+  border: none;
+  padding: 8px 16px;
+  margin-left: 10px;
+  border-radius: 20px;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  font-size: 16px;
+  color: #4e342e;                  /* Marrón suave */
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.menu-link:hover {
+  background-color: #ffb74d;       /* Naranja miel */
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.menu-link:active {
+  transform: scale(0.97);
+}
+.logo {
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  font-size: 26px;
+  color: #e65100;                /* Naranja cálido estilo Winnie Pooh */
+  background: linear-gradient(45deg, #ffcc80, #ffe0b2);
+  padding: 8px 20px;
+  border-radius: 25px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  text-shadow: 1px 1px #fff8e1;
+  display: inline-block;
+}
+/* Navbar general */
+.navbar {
+  background-color: #ffecb3; /* Color miel suave */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  border-bottom: 4px solid #ffd54f;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  border-radius: 0 0 15px 15px;
+}
+
+/* Logo estilizado */
+.logo {
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  font-size: 26px;
+  color: #e65100; /* Naranja estilo Winnie Pooh */
+  background: linear-gradient(45deg, #ffcc80, #ffe0b2);
+  padding: 6px 14px;
+  border-radius: 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  text-shadow: 1px 1px #fff8e1;
+}
+
+/* Contenedor de los botones */
+.nav-links {
+  display: flex;
+  gap: 10px;
+}
+
+/* Botones del navbar */
+.menu-link {
+  background-color: #ffd180;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  font-size: 15px;
+  color: #4e342e;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.menu-link:hover {
+  background-color: #ffb74d;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.menu-link:active {
+  transform: scale(0.97);
+}

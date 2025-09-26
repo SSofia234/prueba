@@ -1,0 +1,51 @@
+<!-- Navbar -->
+<nav class="navbar">
+  <div class="logo">🍼 DulceCuna</div>
+  <div class="links">
+  <button (click)="irSaldo()" class="menu-link">🏡 Muro</button>
+ <button (click)="irPerfil()" class="menu-link">👨🏿‍👩🏿‍👧🏿 Perfil</button>
+ <button (click)="cerrarSesion()" class="menu-link">👋🏿 Cerrar sesion</button>
+  </div>
+</nav>
+<body>
+    
+
+<div class="container">
+  <!-- Crear publicación -->
+  <div class="crear-publicacion card">
+    <img [src]="usuario.avatar" class="avatar" alt="avatar">
+    <textarea [(ngModel)]="nuevoTexto" placeholder="¿Qué quieres compartir hoy?"></textarea>
+    <input [(ngModel)]="nuevaImagen" type="text" placeholder="URL de imagen (opcional)">
+    <button (click)="publicar()">Publicar</button>
+  </div>
+
+  <!-- Posts -->
+  <div *ngFor="let producto of productos" class="card post">
+    <div class="post-header">
+      <img [src]="usuario.avatar" class="avatar">
+      <div>
+        <strong>{{ producto.nombre }}</strong><br>
+        <small>Publicado: {{ producto.fechaPublicacion | date:'short' }}</small>
+      </div>
+    </div>
+
+    <p>{{ producto.descripcion }}</p>
+
+    <img [src]="producto.imagen" class="post-img" (click)="abrirImagen(producto.imagen)">
+
+    <!-- Comentarios -->
+    <div class="comentarios">
+      <div *ngFor="let c of producto.comentarios" class="comentario">
+        {{ c }}
+      </div>
+      <input #comentarioInput type="text" placeholder="Escribe un comentario...">
+      <button (click)="agregarComentario(producto, comentarioInput)">Comentar</button>
+    </div>
+  </div>
+</div>
+
+<!-- Overlay Imagen -->
+<div *ngIf="selectedImage" class="overlay" (click)="cerrarImagen()">
+  <img [src]="selectedImage" class="overlay-img">
+</div>
+</body>

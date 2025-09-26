@@ -1,0 +1,52 @@
+body {
+  background-image: url('https://mail.google.com/mail/u/0?ui=2&ik=c8bd9976bc&attid=0.1&permmsgid=msg-a:r7668709778251973588&th=1993e358f14521a8&view=fimg&fur=ip&permmsgid=msg-a:r7668709778251973588&sz=s0-l75-ft&attbid=ANGjdJ_0CQKBSZrhQeUV1wM1kknAHkUozNyfT2ny8YrmbnhYNeICGgSwP95yzVuh1ZJAuxgvXDri2LqNdZYv8j9ukBnyo9s1JaGQdBEh-8ogF8BNZ3dw4HNIoSAMPcI&disp=emb&realattid=ii_1993e3574454b67414d1&zw');
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.login-box {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+  text-align: center;
+  border: 2px solid #ff99cc; 
+}
+
+h2 {
+  color: #d63384;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  text-align: left;
+  margin-bottom: 5px;
+  color: #555;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background: #d63384; 
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #b52d6a; 
+}

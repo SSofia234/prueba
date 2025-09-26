@@ -1,0 +1,26 @@
+<div class="d-flex">
+  <!-- Menú lateral -->
+  <div class="sidebar bg-primary text-white p-3" style="min-width:220px; height:100vh;">
+    <h4 class="text-center mb-4">Banco Confianza</h4>
+
+    <!-- Home -->
+    <button (click)="irSaldo()" class="menu-link">Conocenos</button>
+
+    <!-- Perfil -->
+    <button (click)="irPerfil()" class="menu-link">Perfil</button>
+
+    <!-- Billetera -->
+    <button (click)="irBilletera()" class="menu-link">Billetera</button>
+
+
+    <hr class="border-light my-3">
+
+    <!-- Cerrar Sesión -->
+    <button (click)="cerrarSesion()" class="menu-link">Cerrar Sesión</button>
+  </div>
+
+  <!-- Contenido principal -->
+  <div class="main-content flex-grow-1 p-4">
+    <!-- Aquí se cargará la página según la ruta -->
+  </div>
+</div>
